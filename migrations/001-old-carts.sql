@@ -1,0 +1,1 @@
+DELETE FROM carts WHERE updated_at < '2026-01-01';
