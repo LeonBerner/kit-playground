@@ -11,3 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: node --test
+  comment:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "${{ github.event.pull_request.title }}"
